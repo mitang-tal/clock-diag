@@ -1,0 +1,16 @@
+{
+  "name": "iPadDock Fix",
+  "description": "Fixed F1Z iPadDock 3.1 for App Library compatibility",
+  "packages": [
+    {
+      "id": "com.xiemu.ipaddock",
+      "name": "程序坞 · iPad（修复版）",
+      "version": "3.1.1",
+      "author": "F1Z · にじ修复",
+      "description": "基于 F1Z iPadDock 3.1 修复 App 资源库卡死：去掉模态资源库创建与系统手势屏蔽，改为直调 iPhone 原生 App 资源库；开关关闭时不再强行初始化资源库。",
+      "section": "程序坞",
+      "file": "packages/com.xiemu.ipaddock-3.1.1.json",
+      "sha256": "e54fecfc2fac67b9f39726eb8ff115464b7caa1a3aac7a90f4800e916d6305e8"
+    }
+  ]
+}
